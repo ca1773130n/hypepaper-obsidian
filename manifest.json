@@ -1,0 +1,10 @@
+{
+  "id": "hypepaper",
+  "name": "HypePaper",
+  "version": "1.0.0",
+  "minAppVersion": "1.8.7",
+  "description": "Turn an arXiv link into a note with the paper's summary, key ideas and code.",
+  "author": "HypePaper",
+  "authorUrl": "https://hypepaper.app/?utm_source=obsidian&utm_medium=plugin&utm_campaign=obsidian-plugin",
+  "isDesktopOnly": false
+}
