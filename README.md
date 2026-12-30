@@ -6,6 +6,14 @@ Paste an arXiv link and get a note that says what the paper does: a short summar
 
 ![A note made from an arXiv link](docs/screenshot.png)
 
+## Install
+
+1. In Obsidian, open **Settings → Community plugins** and turn community plugins on if you have not yet.
+2. Select **Browse** and search for **HypePaper**.
+3. Select **Install**, then **Enable**.
+
+Or start from the [plugin page](https://community.obsidian.md/plugins/hypepaper).
+
 ## Use
 
 1. Open the command palette and run **HypePaper: Add an arXiv paper**.
@@ -40,6 +48,10 @@ Questions: support@hypepaper.app, or open an issue. The source is under the [MIT
 ## 中文说明
 
 粘贴 arXiv 链接，就能生成一篇论文笔记：简短摘要、核心思路、原文摘要、代码链接，以及 HypePaper 上完整分析的链接。
+
+**安装：** 在 Obsidian 中打开「设置 → 第三方插件」，启用第三方插件，再点击「浏览」，搜索 **HypePaper**，安装后启用。
+
+**使用：**
 
 1. 打开命令面板，运行「HypePaper: 添加 arXiv 论文」。
 2. 粘贴 arXiv 链接或编号，例如 `1706.03762`。
