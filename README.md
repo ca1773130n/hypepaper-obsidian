@@ -1,6 +1,6 @@
 # HypePaper
 
-Paste an arXiv link and get a note that says what the paper does: a short summary, the key ideas, the abstract, and links to the code and to the full analysis on [HypePaper](https://hypepaper.app/?utm_source=obsidian&utm_medium=readme&utm_campaign=obsidian-plugin).
+Paste an arXiv link and get a note that says what the paper does: a short summary, the key ideas, the abstract, and links to the code and to the full analysis on [HypePaper](https://hypepaper.app/?utm_source=obsidian&utm_medium=readme&utm_campaign=obsidian-plugin), your first academic research assistant.
 
 [中文说明](#中文说明)
 
